@@ -1,5 +1,5 @@
-##**Modern Data Warehouse & Analytics Project**
-Welcome to the Modern **Data Warehouse and Analytics Project!** 🚀
+##**Modern Data Warehouse**
+Welcome to the Modern **Data Warehouse Project!** 🚀
 
 This project focuses on designing and implementing an end-to-end data warehouse solution using SQL Server. It covers the complete data engineering lifecycle, starting from raw data ingestion and transformation to analytical data modeling and business reporting.
 The main goal is to integrate data from multiple business systems, improve data quality, and transform raw information into meaningful insights that support business decisions.
