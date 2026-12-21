@@ -22,6 +22,7 @@ from silver.crm_cust_info ci
 left join silver.erp_cust_az12 cd on ci.cst_key=cd.cid
 left join silver.erp_loc_a101 loc on ci.cst_key=loc.cid;
 GO
+	
 IF OBJECT_ID ('gold.dim_products','V') IS NOT NULL
 	DROP VIEW gold.dim_products;
 GO
@@ -42,6 +43,7 @@ from silver.crm_prd_info p
 left join silver.erp_px_cat_g1v2 px on p.cat_id=px.id
 where p.prd_end_dt is null;
 GO
+	
 IF OBJECT_ID ('gold.fact_sales','V') IS NOT NULL
 	DROP VIEW gold.fact_sales;
 GO
